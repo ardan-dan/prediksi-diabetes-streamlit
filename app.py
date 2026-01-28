@@ -28,7 +28,7 @@ st.markdown("""
 # 3. Load Assets
 @st.cache_resource
 def load_assets():
-    with open('knn_model.pkl', 'rb') as f: model = pickle.load(f)
+    with open('svm_model.pkl', 'rb') as f: model = pickle.load(f)
     with open('scaler.pkl', 'rb') as f: scaler = pickle.load(f)
     return model, scaler
 
@@ -176,4 +176,5 @@ else:
                     st.success("Seluruh riwayat telah berhasil dibersihkan.")
                     st.rerun()
     else:
+
         st.info("Belum ada arsip riwayat medis.")
